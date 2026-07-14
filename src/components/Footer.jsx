@@ -37,10 +37,11 @@ const Footer = () => {
               className="h-14 mx-auto lg:mx-0"
             />
 
-            <p className="text-gray-400 text-sm mt-3 max-w-md">
-              Modern websites, portfolios and business websites
-              built with React & Tailwind CSS.
-            </p>
+            <p className="mt-2 text-sm text-gray-400 max-w-md leading-7">
+  Creating responsive websites, intuitive UI/UX designs,
+  creative graphics, and digital marketing solutions that
+  help businesses build a strong online presence.
+</p>
 
           </div>
 

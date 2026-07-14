@@ -67,7 +67,7 @@ const Home = () => {
 
         <div className="bg-white/5 border border-cyan-500/10 rounded-3xl p-7 hover:border-cyan-400/30 transition">
           <h3 className="text-4xl font-bold text-cyan-400">
-            14+
+            10+
           </h3>
 
           <p className="text-gray-400 mt-2">
@@ -76,14 +76,14 @@ const Home = () => {
         </div>
 
         <div className="bg-white/5 border border-cyan-500/10 rounded-3xl p-7 hover:border-cyan-400/30 transition">
-          <h3 className="text-4xl font-bold text-cyan-400">
-            React
-          </h3>
+  <h3 className="text-4xl font-bold text-cyan-400">
+    UI/UX
+  </h3>
 
-          <p className="text-gray-400 mt-2">
-            Frontend
-          </p>
-        </div>
+  <p className="text-gray-400 mt-2">
+    Design
+  </p>
+</div>
 
         <div className="bg-white/5 border border-cyan-500/10 rounded-3xl p-7 hover:border-cyan-400/30 transition">
           <h3 className="text-4xl font-bold text-cyan-400">
