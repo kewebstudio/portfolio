@@ -5,13 +5,17 @@ import {
   FaJs,
   FaGithub,
   FaGitAlt,
+  FaNodeJs,
+  FaWordpress,
+  FaFigma,
 } from "react-icons/fa";
 
 import {
   SiTailwindcss,
-  SiVite,
-  SiHostinger,
-  SiFigma,
+  SiTypescript,
+  SiCanva,
+  SiGoogle,
+  SiMeta,
 } from "react-icons/si";
 
 export const skillsData = [
@@ -24,65 +28,93 @@ export const skillsData = [
 
   {
     id: 2,
+    name: "TypeScript",
+    icon: SiTypescript,
+    color: "#3178C6",
+  },
+
+  {
+    id: 3,
     name: "JavaScript",
     icon: FaJs,
     color: "#F7DF1E",
   },
 
   {
-    id: 3,
+    id: 4,
     name: "HTML5",
     icon: FaHtml5,
     color: "#E34F26",
   },
 
   {
-    id: 4,
+    id: 5,
     name: "CSS3",
     icon: FaCss3Alt,
     color: "#1572B6",
   },
 
   {
-    id: 5,
+    id: 6,
     name: "Tailwind CSS",
     icon: SiTailwindcss,
     color: "#06B6D4",
   },
 
   {
-    id: 6,
+    id: 7,
+    name: "Node.js",
+    icon: FaNodeJs,
+    color: "#68A063",
+  },
+
+  {
+    id: 8,
+    name: "WordPress",
+    icon: FaWordpress,
+    color: "#21759B",
+  },
+
+  {
+    id: 9,
+    name: "Figma",
+    icon: FaFigma,
+    color: "#F24E1E",
+  },
+
+  {
+    id: 10,
+    name: "Canva",
+    icon: SiCanva,
+    color: "#00C4CC",
+  },
+
+  {
+    id: 11,
     name: "Git",
     icon: FaGitAlt,
     color: "#F05032",
   },
 
   {
-    id: 7,
+    id: 12,
     name: "GitHub",
     icon: FaGithub,
     color: "#FFFFFF",
   },
 
   {
-    id: 8,
-    name: "Vite",
-    icon: SiVite,
-    color: "#646CFF",
+    id: 13,
+    name: "SEO",
+    icon: SiGoogle,
+    color: "#4285F4",
   },
 
   {
-    id: 9,
-    name: "Hostinger",
-    icon: SiHostinger,
-    color: "#673DE6",
-  },
-
-  {
-    id: 10,
-    name: "Figma",
-    icon: SiFigma,
-    color: "#F24E1E",
+    id: 14,
+    name: "Meta Business",
+    icon: SiMeta,
+    color: "#0467DF",
   },
 ];
 
@@ -95,19 +127,19 @@ export const skillStats = [
 
   {
     id: 2,
-    value: "100%",
-    label: "Responsive Design",
+    value: "React",
+    label: "Frontend Development",
   },
 
   {
     id: 3,
-    value: "5+",
-    label: "Technologies",
+    value: "UI/UX",
+    label: "Design Skills",
   },
 
   {
     id: 4,
-    value: "24/7",
-    label: "Support",
+    value: "SEO",
+    label: "Digital Marketing",
   },
 ];

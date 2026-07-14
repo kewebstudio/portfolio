@@ -1,30 +1,34 @@
 import { motion } from "framer-motion";
-import { Briefcase, Rocket, Globe } from "lucide-react";
+import {
+  Briefcase,
+  Rocket,
+  Globe,
+} from "lucide-react";
 
 const experiences = [
   {
-    year: "2024 - Present",
-    title: "Founder & Website Developer",
+    year: "2025 - Present",
+    title: "Freelance Web Developer",
     company: "KE Web Studio",
     icon: <Rocket size={28} />,
     description:
-      "Building modern, responsive and professional websites for businesses, startups and personal brands. Specializing in React development, website design, performance optimization and custom web solutions.",
+      "Developing responsive websites using React, TypeScript, Tailwind CSS, WordPress, and Node.js. Building portfolio websites, business websites, landing pages, and modern user interfaces while continuously enhancing frontend development skills.",
   },
   {
-    year: "2023 - Present",
-    title: "Freelance Website Developer",
-    company: "Independent Projects",
+    year: "2023 - 2025",
+    title: "Independent Web Developer & Digital Marketing",
+    company: "Personal Projects",
     icon: <Briefcase size={28} />,
     description:
-      "Designing and developing websites for cafés, restaurants, consultancies, salons, farmhouses, e-commerce stores and local businesses with a strong focus on user experience and mobile responsiveness.",
+      "Developed WordPress websites for Amazon Affiliate marketing, integrated affiliate products, applied SEO fundamentals, managed Meta Business Suite, and created digital marketing content for social media platforms.",
   },
   {
-    year: "2022 - Present",
-    title: "Website Design & Development",
-    company: "Continuous Learning",
+    year: "2022 - 2023",
+    title: "Trainee Associate Software Engineer",
+    company: "Mphasis",
     icon: <Globe size={28} />,
     description:
-      "Creating real-world website projects, improving modern web development skills, mastering React and Tailwind CSS, and building visually engaging digital experiences.",
+      "Worked on Java applications using Spring Boot, REST APIs, SQL databases, and Git while collaborating with development teams and following software development best practices.",
   },
 ];
 
@@ -50,12 +54,13 @@ const Experience = () => {
           </p>
 
           <h2 className="text-4xl md:text-5xl font-bold mt-4">
-            My Journey
+            Professional Journey
           </h2>
 
           <p className="text-gray-400 max-w-2xl mx-auto mt-5">
-            A timeline of my growth as a website developer,
-            freelancer and founder of KE Web Studio.
+            My experience in software development, web development,
+            UI design, WordPress, and digital marketing through
+            professional work and independent projects.
           </p>
 
         </motion.div>
@@ -114,8 +119,7 @@ const Experience = () => {
 
               </motion.div>
             ))}
-
-          </div>
+                      </div>
 
         </div>
 

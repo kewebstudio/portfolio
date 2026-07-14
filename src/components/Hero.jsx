@@ -12,7 +12,7 @@ const Hero = () => {
       id="home"
       className="relative overflow-hidden bg-[#07111F] pt-20 md:pt-24 pb-12"
     >
-      {/* Optimized Background Glow */}
+      {/* Background Glow */}
       <div className="absolute top-0 left-0 w-72 h-72 bg-cyan-500/20 blur-[80px] pointer-events-none" />
       <div className="absolute bottom-0 right-0 w-72 h-72 bg-blue-500/20 blur-[80px] pointer-events-none" />
 
@@ -20,15 +20,15 @@ const Hero = () => {
 
         <div className="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
 
-          {/* LEFT */}
+          {/* Left Content */}
           <motion.div
-            initial={{ opacity: 0, y: 30 }}
+            initial={{ opacity: 0, y: 40 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6 }}
-            style={{ willChange: "transform" }}
+            transition={{ duration: 0.7 }}
           >
-            <span className="inline-flex items-center px-4 py-2 rounded-full border border-cyan-400/20 bg-cyan-400/10 text-cyan-400 text-xs md:text-sm mb-4">
-              KE Web Studio • Professional Website Solutions
+
+            <span className="inline-flex items-center rounded-full border border-cyan-400/20 bg-cyan-400/10 px-4 py-2 text-xs md:text-sm text-cyan-400 mb-5">
+              Web Developer • UI Designer • Digital Marketing
             </span>
 
             <h1 className="font-bold leading-tight">
@@ -37,49 +37,45 @@ const Hero = () => {
                 Hi, I'm
               </span>
 
-              <span className="block mt-1 text-4xl md:text-7xl bg-gradient-to-r from-cyan-400 via-blue-400 to-cyan-300 bg-clip-text text-transparent">
+              <span className="block mt-2 text-5xl md:text-7xl bg-gradient-to-r from-cyan-400 via-blue-400 to-cyan-300 bg-clip-text text-transparent">
                 Evangeline
               </span>
 
-              <p className="mt-2 text-cyan-400 text-lg md:text-2xl font-medium">
-                Founder of KE Web Studio
-              </p>
-
-              <div className="mt-3 min-h-[45px] md:min-h-[60px] flex items-center">
-                <span className="text-lg md:text-3xl text-gray-300 font-semibold">
-                  <TypeAnimation
-                    sequence={[
-                      "Professional Website Developer",
-                      2000,
-                      "Business Website Specialist",
-                      2000,
-                      "React & Tailwind Developer",
-                      2000,
-                      "Responsive Website Expert",
-                      2000,
-                      "Freelance Website Developer",
-                      2000,
-                    ]}
-                    speed={50}
-                    repeat={Infinity}
-                  />
-                </span>
-              </div>
-
             </h1>
 
-            <p className="mt-4 text-gray-400 text-base md:text-lg leading-relaxed max-w-xl">
-              I design and develop modern, responsive websites for
-              businesses, cafes, salons, farmhouses, consultancies,
-              e-commerce brands and personal portfolios.
+            <h2 className="mt-4 text-xl md:text-3xl font-semibold text-cyan-400">
+
+              <TypeAnimation
+                sequence={[
+                  "Creative Web Developer",
+                  2000,
+                  "UI/UX Designer",
+                  2000,
+                  "WordPress Developer",
+                  2000,
+                  "Digital Marketing",
+                  2000,
+                ]}
+                speed={50}
+                repeat={Infinity}
+              />
+
+            </h2>
+
+            <p className="mt-6 max-w-2xl text-base md:text-lg leading-8 text-gray-400">
+              I specialize in responsive web development, UI design,
+              WordPress, and digital marketing. I build modern,
+              user-friendly websites, create engaging interfaces,
+              apply SEO best practices, and develop digital experiences
+              that help businesses establish a strong online presence.
             </p>
 
             {/* Buttons */}
-            <div className="flex flex-col sm:flex-row gap-4 mt-6">
+            <div className="mt-8 flex flex-col sm:flex-row gap-4">
 
               <button
                 onClick={() => navigate("/projects")}
-                className="w-full sm:w-auto flex items-center justify-center gap-2 bg-cyan-400 text-black px-8 py-4 rounded-xl font-semibold hover:scale-105 transition-all duration-300"
+                className="flex items-center justify-center gap-2 rounded-xl bg-cyan-400 px-8 py-4 font-semibold text-black transition-all duration-300 hover:scale-105"
               >
                 View Projects
                 <ArrowRight size={18} />
@@ -87,72 +83,128 @@ const Hero = () => {
 
               <button
                 onClick={() => navigate("/contact")}
-                className="w-full sm:w-auto flex items-center justify-center gap-2 border border-cyan-400 text-cyan-400 px-8 py-4 rounded-xl font-semibold hover:bg-cyan-400 hover:text-black transition-all duration-300"
+                className="rounded-xl border border-cyan-400 px-8 py-4 font-semibold text-cyan-400 transition-all duration-300 hover:bg-cyan-400 hover:text-black"
               >
                 Contact Me
               </button>
 
             </div>
 
-            {/* Stats */}
-            <div className="grid grid-cols-3 gap-4 md:gap-8 mt-8">
+            {/* Quick Stats */}
+<div className="mt-10 grid grid-cols-3 gap-6">
 
-              <div>
-                <h3 className="text-2xl md:text-5xl font-bold text-cyan-400">
-                  10+
-                </h3>
+  <div>
+    <h3 className="text-3xl md:text-5xl font-bold text-cyan-400">
+      10+
+    </h3>
 
-                <p className="text-gray-500 text-xs md:text-sm mt-1">
-                  Projects Built
-                </p>
-              </div>
+    <p className="mt-2 text-xs md:text-sm text-gray-500">
+      Projects Built
+    </p>
+  </div>
 
-              <div>
-                <h3 className="text-2xl md:text-5xl font-bold text-cyan-400">
-                  100%
-                </h3>
+  <div>
+    <h3 className="text-3xl md:text-5xl font-bold text-cyan-400">
+      10+
+    </h3>
 
-                <p className="text-gray-500 text-xs md:text-sm mt-1">
-                  Responsive
-                </p>
-              </div>
+    <p className="mt-2 text-xs md:text-sm text-gray-500">
+      Technologies
+    </p>
+  </div>
 
-              <div>
-                <h3 className="text-2xl md:text-5xl font-bold text-cyan-400">
-                  24/7
-                </h3>
+  <div>
+    <h3 className="text-3xl md:text-5xl font-bold text-cyan-400">
+      UI/UX
+    </h3>
 
-                <p className="text-gray-500 text-xs md:text-sm mt-1">
-                  Support
-                </p>
-              </div>
+    <p className="mt-2 text-xs md:text-sm text-gray-500">
+      Design Focus
+    </p>
+  </div>
 
-            </div>
+</div>
 
           </motion.div>
-
-          {/* RIGHT */}
+                    {/* Right Side */}
           <motion.div
-            initial={{ opacity: 0, scale: 0.95 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 0.6 }}
-            style={{ willChange: "transform" }}
+            initial={{ opacity: 0, x: 40, scale: 0.95 }}
+            animate={{ opacity: 1, x: 0, scale: 1 }}
+            transition={{ duration: 0.8 }}
             className="hidden lg:flex justify-center"
           >
             <div className="relative">
 
-              <div className="absolute inset-0 bg-cyan-500 blur-[60px] opacity-25" />
+              {/* Glow */}
+              <div className="absolute inset-0 rounded-[40px] bg-cyan-500/20 blur-[90px]" />
 
-              <div className="relative bg-gradient-to-b from-[#0F1F33] to-[#07111F] border border-cyan-500/20 rounded-[40px] p-8 shadow-2xl">
+              {/* Main Card */}
+              <div className="relative rounded-[36px] border border-cyan-500/20 bg-gradient-to-br from-[#102238] via-[#0A1829] to-[#07111F] p-10 shadow-[0_30px_90px_rgba(6,182,212,0.18)]">
+
                 <img
                   src={logo}
                   alt="KE Web Studio"
                   loading="eager"
                   decoding="async"
-                  width="400"
-                  height="260"
-                  className="w-[400px]"
+                  width={380}
+                  height={380}
+                  className="mx-auto w-[320px] xl:w-[380px]"
                 />
+
+                <div className="mt-10 space-y-4">
+
+                  <div className="flex items-center justify-between rounded-xl border border-cyan-500/10 bg-white/5 px-5 py-4">
+                    <span className="text-gray-400">
+                      Web Development
+                    </span>
+
+                    <span className="font-semibold text-cyan-400">
+                      React.js
+                    </span>
+                  </div>
+
+                  <div className="flex items-center justify-between rounded-xl border border-cyan-500/10 bg-white/5 px-5 py-4">
+                    <span className="text-gray-400">
+                      UI / UX Design
+                    </span>
+
+                    <span className="font-semibold text-cyan-400">
+                      Figma
+                    </span>
+                  </div>
+
+                  <div className="flex items-center justify-between rounded-xl border border-cyan-500/10 bg-white/5 px-5 py-4">
+                    <span className="text-gray-400">
+                      CMS
+                    </span>
+
+                    <span className="font-semibold text-cyan-400">
+                      WordPress
+                    </span>
+                  </div>
+
+                  <div className="flex items-center justify-between rounded-xl border border-cyan-500/10 bg-white/5 px-5 py-4">
+                    <span className="text-gray-400">
+                      Styling
+                    </span>
+
+                    <span className="font-semibold text-cyan-400">
+                      Tailwind CSS
+                    </span>
+                  </div>
+
+                  <div className="flex items-center justify-between rounded-xl border border-cyan-500/10 bg-white/5 px-5 py-4">
+                    <span className="text-gray-400">
+                      Digital Marketing
+                    </span>
+
+                    <span className="font-semibold text-cyan-400">
+                      SEO • Meta
+                    </span>
+                  </div>
+
+                </div>
+
               </div>
 
             </div>
